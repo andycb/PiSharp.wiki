@@ -1,13 +1,13 @@
 # Installing Mono
 
-To use Pi# under Linux or OSX you will first need to install the open source .NET implementation, Mono. To get Mono for your operating system please visit http://www.go-mono.com/mono-downloads/download.html.
+To use Pi# under Linux or OSX you will first need to install the open source .NET implementation, Mono. To get Mono for your operating system please visit [http://www.go-mono.com/mono-downloads/download.html](http://www.go-mono.com/mono-downloads/download.html).
 
 On Debian "Squeeze" for the Raspbery Pi, you may install Mono by typing the following command into the terminal:
 
     sudo apt-get install mono-devel
 
 Note that at time of writing, there appears to be issues when using the "mono-complete" package.
-Starting the Simulator
+# Starting the Simulator
 
 Under Windows this is as simple as double clicking PiSharp.GpioSimulator.exe.
 
